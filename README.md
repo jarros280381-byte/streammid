@@ -36,16 +36,12 @@ https://github.com/jarros280381-byte/streammid/releases/latest/download/StreamMI
 Presiona **Ir / Go**. Cuando termine, presiona **Instalar** y luego **Listo** (puedes borrar el archivo descargado, ya no se necesita).
 
 ### 4. Entra con tu cuenta
-Abre **StreamMID**. Tienes dos formas:
-- **Desde tu celular (más fácil):** escanea el **código QR** de la pantalla (o entra a **streammid-activar.netlify.app** y escribe el **MAC** y la **clave** que aparecen). Ahí se carga tu cuenta y la tele entra sola en unos segundos.
-- **En la tele:** escribe el **servidor, usuario y contraseña** que te dio StreamMID (o tu link M3U).
-
-Se guardan y no tienes que volver a escribirlos. El MAC y la clave también están en **👤 Cuentas**.
+Abre **StreamMID** y escribe el **servidor, usuario y contraseña** que te dio StreamMID (o tu link M3U). Se guardan y no tienes que volver a escribirlos.
 
 ---
 
 ## Cómo se usa
-- **TV en vivo:** categorías a la izquierda, canales en medio y vista previa con la guía (qué pasan ahorita y qué sigue) a la derecha. **OK** = pantalla completa · **↑ ↓** = cambiar de canal.
+- **TV en vivo:** vista previa arriba con la guía (qué pasan ahorita y qué sigue); abajo las categorías en fila (con «Todos»), las pestañas **Categorías / ⭐ Favoritos** y los canales con su logo, número y programa actual. **OK** = pantalla completa · **↑ ↓** = cambiar de canal.
 - **Guía completa:** botón **📅 Guía** o la tecla **Menú ☰** del control.
 - **Películas y Series:** **OK** pausa · **← →** adelanta o regresa 10 s (dejándolo apretado, 1 minuto).
 - **Favoritos ⭐:** deja apretado **OK** sobre un canal, película o serie.
