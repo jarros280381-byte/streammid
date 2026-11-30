@@ -36,7 +36,11 @@ https://github.com/jarros280381-byte/streammid/releases/latest/download/StreamMI
 Presiona **Ir / Go**. Cuando termine, presiona **Instalar** y luego **Listo** (puedes borrar el archivo descargado, ya no se necesita).
 
 ### 4. Entra con tu cuenta
-Abre **StreamMID** y escribe el **servidor, usuario y contraseña** que te dio StreamMID (o tu link M3U). Se guardan y no tienes que volver a escribirlos.
+Abre **StreamMID**. Tienes dos formas:
+- **Desde tu celular (más fácil):** escanea el **código QR** de la pantalla (o entra a **streammid-activar.netlify.app** y escribe el **MAC** y la **clave** que aparecen). Ahí se carga tu cuenta y la tele entra sola en unos segundos.
+- **En la tele:** escribe el **servidor, usuario y contraseña** que te dio StreamMID (o tu link M3U).
+
+Se guardan y no tienes que volver a escribirlos. El MAC y la clave también están en **👤 Cuentas**.
 
 ---
 
@@ -51,7 +55,7 @@ La app avisa sola cuando hay una versión nueva: presiona **Actualizar**. La pri
 
 ## ¿Problemas?
 - **"App no instalada"**: si tenías una versión de prueba anterior, desinstálala primero y vuelve a instalar.
-- **Un canal no abre**: prueba otro; si ninguno abre, revisa tu internet o contacta a StreamMID.
+- **Un canal no abre**: prueba otro. La app te dice si es tu internet o si el servidor de tu lista no responde (caído o bloqueado por tu compañía de internet); en ese caso contacta a tu proveedor.
 
 ---
 
