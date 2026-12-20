@@ -36,7 +36,7 @@ https://github.com/jarros280381-byte/streammid/releases/latest/download/StreamMI
 Presiona **Ir / Go**. Cuando termine, presiona **Instalar** y luego **Listo** (puedes borrar el archivo descargado, ya no se necesita).
 
 ### 4. Entra con tu cuenta
-Abre **StreamMID** y escribe el **servidor, usuario y contraseña** que te dio StreamMID (o tu link M3U). Se guardan y no tienes que volver a escribirlos.
+Abre **StreamMID** y escribe solo tu **usuario y contraseña** de StreamMID: la app encuentra tu servidor sola. Se guardan y no tienes que volver a escribirlos. (¿Tienes un servidor propio o un link M3U? Deja apretado OK en **Entrar** para escribirlo a mano.)
 
 ---
 
